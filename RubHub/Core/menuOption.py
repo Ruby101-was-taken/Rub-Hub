@@ -20,6 +20,7 @@ class MenuOption:
             return defaultValue
         
     def Chosen(self):
+        print("=====")
         for component in self.components:
             component.Chosen()
         

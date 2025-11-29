@@ -28,3 +28,6 @@ class Menu:
     def ChoseOption(self, option:int):
         if -1 < option-1 < len(self.options):
             self.options[option-1].Chosen()
+        else:
+            from RubHub.Core.menuManager import MenuManager
+            MenuManager.SetError(f"{option} is not a valid choice.\nTry again")

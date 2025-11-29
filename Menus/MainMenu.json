@@ -1,20 +1,19 @@
 {
-    "name": "untitled",
+    "name": "Main Menu",
     "options":[
         {
-            "name": "test",
+            "name": "Programs",
             "action": [
                 {
-                "LoadMenu": "MainMenu.json"
-                },
+                "LoadMenu": "Programs/ProgramsMenu.json"
+                }
+            ]
+        },
+        {
+            "name": "Pinned Files",
+            "action": [
                 {
-                "OpenFile": "C:/Users/ruby_/Desktop/python/ReallyFastRat/playerBigNew.png"
-                },
-                {
-                "OpenFolder": "C:/Users/ruby_/Desktop/python/ReallyFastRat"
-                },
-                {
-                "RunPython": "RubHub/Programs/test.py"
+                "LoadMenu": "PinnedFiles/PinnedFiles.json"
                 }
             ]
         }

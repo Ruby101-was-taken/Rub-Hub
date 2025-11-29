@@ -1,0 +1,13 @@
+{
+    "name": "Image Tools",
+    "options":[
+        {
+            "name": "Bulk Resize Images",
+            "action": [
+                {
+                "RunPython": "RubHub/Programs/ImageTools/BulkResize.py"
+                }
+            ]
+        }
+    ]
+}

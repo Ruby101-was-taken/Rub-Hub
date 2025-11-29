@@ -1,0 +1,13 @@
+{
+    "name": "Programs Menu",
+    "options":[
+        {
+            "name": "Image Tools",
+            "action": [
+                {
+                "LoadMenu": "Programs/ImageTools/ImageTools.json"
+                }
+            ]
+        }
+    ]
+}

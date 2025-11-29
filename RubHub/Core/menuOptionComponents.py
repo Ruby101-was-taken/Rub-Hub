@@ -22,7 +22,11 @@ class LoadMenu(Component):
     def Chosen(self):
         from RubHub.Core.menuManager import MenuManager
         from RubHub.Core.menu import Menu
-        MenuManager.SetMenu(Menu(self.menu))
+        try:
+            MenuManager.SetMenu(Menu(self.menu))
+        except FileNotFoundError:
+            from RubHub.Core.menuManager import MenuManager
+            MenuManager.SetError(f"{self.menu} does not exist")
         return super().Chosen()
     
 @AddComponentToList
@@ -31,7 +35,11 @@ class OpenFile(Component):
         super().__init__()
         self.filePath = filePath
     def Chosen(self):
-        os.startfile(self.filePath)
+        try:
+            os.startfile(self.filePath)
+        except FileNotFoundError:
+            from RubHub.Core.menuManager import MenuManager
+            MenuManager.SetError(f"File, {self.filePath}, not found")
         return super().Chosen()
     
 @AddComponentToList
@@ -40,7 +48,11 @@ class OpenFolder(Component):
         super().__init__()
         self.filePath = filePath
     def Chosen(self):
-        os.startfile(self.filePath)
+        try:
+            os.startfile(self.filePath)
+        except FileNotFoundError:
+            from RubHub.Core.menuManager import MenuManager
+            MenuManager.SetError(f"Folder, {self.filePath}, not found")
         return super().Chosen()
     
 @AddComponentToList
