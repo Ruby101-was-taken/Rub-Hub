@@ -1,0 +1,13 @@
+{
+    "name": "Minecraft Tools",
+    "options":[
+        {
+            "name": "Mod Control",
+            "action": [
+                {
+                "LoadMenu": "Programs/MinecraftTools/ModControls/ModControls.json"
+                }
+            ]
+        }
+    ]
+}

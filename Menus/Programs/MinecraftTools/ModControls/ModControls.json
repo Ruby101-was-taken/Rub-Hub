@@ -1,0 +1,13 @@
+{
+    "name": "Mod Control",
+    "options":[
+        {
+            "name": "Load Mod Version",
+            "action": [
+                {
+                "RunPython": "RubHub/Programs/MinecraftTools/ModControls/LoadModVersion.py"
+                }
+            ]
+        }
+    ]
+}

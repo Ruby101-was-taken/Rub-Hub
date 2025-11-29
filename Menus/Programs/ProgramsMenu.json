@@ -8,6 +8,14 @@
                 "LoadMenu": "Programs/ImageTools/ImageTools.json"
                 }
             ]
+        },
+        {
+            "name": "Minecraft Tools",
+            "action": [
+                {
+                "LoadMenu": "Programs/MinecraftTools/MinecraftTools.json"
+                }
+            ]
         }
     ]
 }
