@@ -11,6 +11,7 @@
         },
         {
             "name": "Pinned Files",
+            "desc": "Quick access to files you have pinned.",
             "action": [
                 {
                 "LoadMenu": "PinnedFiles/PinnedFiles.json"

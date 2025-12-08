@@ -16,7 +16,10 @@ class Menu:
         
     def AddMenuOption(self, option:MenuOption):
         self.options.append(option)
-        self.menuString = f"{self.menuString}{len(self.options)}: {option.name}\n"
+        name = option.name
+        if len(option.desc) > 0:
+            name = f"{name} - {option.desc}"
+        self.menuString = f"{self.menuString}{len(self.options)}: {name}\n"
         
     def SetAttribute(self, dictionary, key, defaultValue):
         if key in dictionary:

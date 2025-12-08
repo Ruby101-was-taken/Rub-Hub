@@ -6,6 +6,7 @@ class MenuOption:
     def __init__(self, info:dict):
         self.name = self.SetAttribute(info, "name", "untitled option")
         self.action = self.SetAttribute(info, "action", [])
+        self.desc = self.SetAttribute(info, "desc", "")
         self.actionType:ActionTypes
         self.components:List[Component] = []
         for action in self.action:
