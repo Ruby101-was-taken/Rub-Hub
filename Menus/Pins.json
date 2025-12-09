@@ -1,0 +1,11 @@
+{
+    "format": 1,
+    "name": "Pinned Files",
+    "desc": "Quick access to files you have pinned.",
+    "action": [
+        {
+        "LoadMenu": "PinnedFiles"
+        }    
+    ],
+    "index": 0
+}

@@ -1,0 +1,11 @@
+{
+    "format": 1,
+    "name": "Programs",
+    "desc": "Useful tools",
+    "action": [
+        {
+        "LoadMenu": "Programs"
+        }
+    ],
+    "index": 1
+}

@@ -42,11 +42,21 @@ class MenuManager:
             print(f"{MenuManager.currentMenu.menuString}0: Quit")
     @staticmethod
     def PickOption():
+        inpt = input("> ")
         try:
-            ans:int = int(input("> "))
+            ans:int = int(inpt)
         except ValueError:
-            MenuManager.SetError("Invalid input.")
-            return
+            if inpt.lower() == "q":
+                MenuManager.Exit()
+            elif inpt.lower() == "n":
+                MenuManager.SetError("Will be add menu option.")
+                return
+            elif inpt == ":3":
+                MenuManager.SetError("haiiii :3")
+                return
+            else:
+                MenuManager.SetError("Invalid input.")
+                return
         if ans == 0:
             try:
                 if not MenuManager.currentMenu.topMenu is None:

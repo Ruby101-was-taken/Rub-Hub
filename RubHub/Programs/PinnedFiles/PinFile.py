@@ -4,24 +4,23 @@ import json, os
 
 print("Choose the folder to pin...")
 
-pinnedFilesPath = "Menus/PinnedFiles/PinnedFiles.json"
+pinnedFilesPath = "Menus/PinnedFiles"
 
 directory = filedialog.askdirectory()
 if len(directory) > 0:
-    with open(pinnedFilesPath, 'r') as jsonFile:
-        files = json.load(jsonFile)
     optionName:str = input("Enter the name that will show in the menu.\n> ")
     option = {
-            "name": optionName,
-            "action": [
-                {
-                "OpenFolder": directory
-                }
-            ]
-        }
-    files["options"].append(option)
+        "format": 1,
+        "name": optionName,
+        "action": [
+            {
+            "OpenFolder": directory
+            }
+        ],
+        "index": len(os.listdir(pinnedFilesPath))
+    }
     os.makedirs(os.path.dirname(pinnedFilesPath), exist_ok=True)
-    with open(pinnedFilesPath, "w") as file:
-        json.dump(files, file, indent=4)
+    with open(f"{pinnedFilesPath}/{optionName}.json", "w") as file:
+        json.dump(option, file, indent=4)
 else:
     print("No directory selected...")

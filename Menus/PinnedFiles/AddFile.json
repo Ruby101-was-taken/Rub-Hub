@@ -1,0 +1,9 @@
+{
+    "format": 1,
+    "name": "Pin File",
+    "action": [
+        {
+            "RunPython": "RubHub/Programs/PinnedFiles/PinFile.py"
+        }
+    ]
+}

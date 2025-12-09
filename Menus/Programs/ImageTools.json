@@ -1,0 +1,10 @@
+{
+    "format": 1,
+    "name": "Image Tools",
+    "action": [
+        {
+        "LoadMenu": "Programs/ImageTools"
+        }
+    ],
+    "index": 1
+}

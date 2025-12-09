@@ -8,7 +8,7 @@ print("Welcome to RubHub")
 
 
 run:bool = True
-MenuManager.SetMenu(Menu("MainMenu.json"))
+MenuManager.SetMenu(Menu(""))
 
 while run:
     try:
